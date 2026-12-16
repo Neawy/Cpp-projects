@@ -1,3 +1,4 @@
+// Solving 12th -14th AAST project, +if wrong -1 point "not necessary" 
 #include <stdio.h>
 #include <stdlib.h>
 
