@@ -1,4 +1,6 @@
 /*
+Q6: 
+
 Write a program that displays all numbers divisible by 3 in the range 1 – 100
 */
 #include <stdio.h>
