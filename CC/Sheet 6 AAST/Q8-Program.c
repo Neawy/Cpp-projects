@@ -1,4 +1,6 @@
 /*
+Q8:
+
 8. Write a program that produces the following output for the given input.
 
 Input  Output
