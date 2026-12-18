@@ -1,3 +1,5 @@
+// Q1: 
+
 #include <stdio.h>
 int main(){
 int n;
