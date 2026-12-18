@@ -1,4 +1,6 @@
 /*
+Q7:
+
 7. Write a program that displays all numbers from 1 to y that are divisible by x,
 where x and y are entered by the user:
 Example:
