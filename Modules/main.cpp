@@ -1,5 +1,11 @@
-#include "hello.h"
-
+#include <iostream>
+#include "yiin.h"
 int main(){
-    welcome();
+    int x;
+    std::cout << "x: ";
+    std::cin >> x;
+    if (x == 0){
+        goo();
+    }
+    return 0;
 }
