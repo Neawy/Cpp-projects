@@ -1,11 +1,15 @@
 #include <iostream>
-#include "yiin.h"
+#include "1.h"
 int main(){
-    int x;
-    std::cout << "x: ";
-    std::cin >> x;
-    if (x == 0){
-        goo();
-    }
-    return 0;
+
+char p;
+std::cout << "I: ";
+std::cin >>p;
+
+if (p == 'x'){
+    x();
+} else if (p == 'y'){
+    y();
+}
+return 0;
 }
