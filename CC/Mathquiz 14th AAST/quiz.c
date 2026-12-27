@@ -4,7 +4,7 @@
 #include <stdlib.h>
 #include <ctype.h>
 
-
+// still working on it , it works fine if the inputs are fine..
 char c[] = {'A', 'S', 'M', 'D', 'E'};
 char input = ' ';
 
