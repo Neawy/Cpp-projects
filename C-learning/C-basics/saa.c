@@ -4,7 +4,7 @@ int main() {
 
     char name[] = "Elias";
     char food[] = "Pizza";
-    char email[] = "elias082@gmail.com";
+    char email[] = "EXAMPLE@gmail.com";
 
 
     printf("Hello %s\n", name);
